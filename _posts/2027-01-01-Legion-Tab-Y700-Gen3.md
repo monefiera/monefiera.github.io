@@ -58,7 +58,8 @@ Lenovoからsn.imgを申請する事も可能ですがLenovoにシリアルナ�
 ## ② GBL-root
 本機体は8 Gen5/8 Elite Gen5世代固有の脆弱性により、**Locked状態を偽装してのroot化**が可能です。<br>
 勿論MEETS_STRONG_INTEGRITYも通ります(純正OSのZUX/ZUIでのみ確認、カスタムROMでは未検証)。<br>
-ZUX/ZUIでの簡易なやり方をここに記載します。<br>
+が、最近G社がカーネルもかなり正確に見るようになったため、基本的にはKSU系のLKMモードを推奨します(最近[SUSFSも使えるようになりました](https://github.com/inforcqb/susfs4ksu-for-lkm)し)。
+ZUX/ZUIでの簡易なやり方となりますが、ここに手順を記載します。<br>
 
 (1) [ここ](https://github.com/miner7222/gbl_root_baldur/releases/latest)からefisp eflをダウンロード。どれでも動きますがARB版が望ましいです。<br>
 (2) [LTBox](https://github.com/miner7222/LTBox)と[こちら](https://monefiera.github.io/TB323FU_Tools/EDL-Tools.rar)に置いたEDL用ローダを用いて、端末にフラッシュする<br>
