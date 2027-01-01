@@ -60,7 +60,7 @@ Lenovoからsn.imgを申請する事も可能ですがLenovoにシリアルナ�
 勿論MEETS_STRONG_INTEGRITYも通ります(純正OSのZUX/ZUIでのみ確認、カスタムROMでは未検証)。<br>
 ZUX/ZUIでの簡易なやり方をここに記載します。<br>
 
-(1) [ここ](https://github.com/miner7222/gbl_root_baldur/releases/latest)からefisp imgをダウンロード。どれでも動きますがARB版が望ましいです。<br>
+(1) [ここ](https://github.com/miner7222/gbl_root_baldur/releases/latest)からefisp eflをダウンロード。どれでも動きますがARB版が望ましいです。<br>
 (2) [LTBox](https://github.com/miner7222/LTBox)と[こちら](https://monefiera.github.io/TB323FU_Tools/EDL-Tools.rar)に置いたEDL用ローダを用いて、端末にフラッシュする<br>
 (3) 同じく[LTBoxの手順](https://miner7222.github.io/ltbox/en/root-a-device.html)に従ってroot化を実行する。
 
@@ -82,7 +82,14 @@ Magiskモジュールに頼らず任意のフォント(ttfファイル必須)に
 # How to activate ROW ROM
 ある意味禁断の手段になります。他操作以上にご注意の上実行願います。
 <details>
-一旦工事中
+<summary>こ　う　か　い　し　ま　せ　ん　ね　？</summary>
+本手順の適用により、SoC内のRMPBを書き換えて完全なグローバル化が可能になっています。<br>
+ただしアップデートでの文鎮化等のリスクは引き続きあると思われます。以下はある程度EDLフラッシュ等について、わかっている前提で記述します。<br>
+
+(0) 前提としてZUX1.5/ZUI18.0でしか動作しません。ZUI18.5移行の場合は18.0のablをフラッシュしてください。 <br>
+(1) ZUI18.0のファームをEDLフラッシュ、GBL Root Baldurのgeneric_superfastboot_row_arb.efiもフラッシュしてデータを消去した後、<kbd>fastboot flashing lock</kbd>を実行。<br>
+(2) 正常な起動を確認した後、再びbootloaderに戻り、<kbd>fastboot oem unlock-region ROW</kbd>を実行。<br>
+(3) Change Region DONE! 再びCN/PRC版に戻したい場合はZUXとgeneric_superfastboot_prc_arb.efiをフラッシュの上、<kbd>fastboot oem unlock-region PRC</kbd>を実行してください。<br>
 </details>
 
 # Links
